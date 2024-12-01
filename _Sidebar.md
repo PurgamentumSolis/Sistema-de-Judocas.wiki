@@ -26,3 +26,12 @@
 - [Caso de Uso E7 ‐ Adicionar Entidade](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/06.7-Teste-Caso-de-Uso-E7-%E2%80%90-Adicionar-Entidade)
 - [Caso de Uso E8 ‐ Buscar Entidade](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/06.8-Teste-Caso-de-Uso-E8-%E2%80%90-Buscar-Entidade)
 - [Caso de Uso E9 ‐ Atualizar Entidade](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/06.9-Teste-Caso-de-Uso-E9-%E2%80%90-Atualizar-Entidade)
+
+---
+
+## 🧪 Testes de Caixa-Branca
+
+- [Teste de Caixa-Branca 01]()
+- [Teste de Caixa-Branca 01]()
+- [Teste de Caixa-Branca 01]()
+- [Teste de Caixa-Branca 01]()
