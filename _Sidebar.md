@@ -1,5 +1,3 @@
-# Sidebar Sistema de Judocas
-
 ## 📘 Documentação do Projeto
 
 - [🏠 Home](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki)
