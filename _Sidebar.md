@@ -1,0 +1,30 @@
+# Custom Sidebar
+
+## 📘 Documentação do Projeto
+
+- [🏠 Home](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki)
+- [📜 Introdução](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/00.-Introdu%C3%A7%C3%A3o)
+- [🚧 Restrições](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/01.-Restri%C3%A7%C3%B5es)
+- [⚠️ Riscos](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/02.-Riscos)
+- [📝 Requisitos Funcionais & Não Funcionais](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/03.-Requisitos-Funcionais-&-N%C3%A3o-Funcionais)
+
+---
+
+## 📊 Diagramas e Especificações
+
+- [📐 Diagramas do Sistema](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/04.-Diagramas-do-Sistema)
+- [📄 Especificações dos Casos de Uso](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/05.-Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso)
+
+---
+
+## 🧪 Testes de Casos de Uso
+
+- [Caso de Uso E1 ‐ Adicionar Aluno](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/06.1-Teste-Caso-de-Uso-E1-%E2%80%90-Adicionar-Aluno)
+- [Caso de Uso E2 ‐ Buscar Aluno](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/06.2-Teste-Caso-de-Uso-E2-%E2%80%90-Buscar-Aluno)
+- [Caso de Uso E3 ‐ Atualizar Aluno](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/06.3-Teste-Caso-de-Uso-E3-%E2%80%90-Atualizar-Aluno)
+- [Caso de Uso E4 ‐ Adicionar Professor](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/06.4-Teste-Caso-de-Uso-E4-%E2%80%90-Adicionar-Professor)
+- [Caso de Uso E5 ‐ Buscar Professor](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/06.5-Teste-Caso-de-Uso-E5-%E2%80%90-Buscar-Professor)
+- [Caso de Uso E6 ‐ Atualizar Professor](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/06.6-Teste-Caso-de-Uso-E6-%E2%80%90-Atualizar-Professor)
+- [Caso de Uso E7 ‐ Adicionar Entidade](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/06.7-Teste-Caso-de-Uso-E7-%E2%80%90-Adicionar-Entidade)
+- [Caso de Uso E8 ‐ Buscar Entidade](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/06.8-Teste-Caso-de-Uso-E8-%E2%80%90-Buscar-Entidade)
+- [Caso de Uso E9 ‐ Atualizar Entidade](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/06.9-Teste-Caso-de-Uso-E9-%E2%80%90-Atualizar-Entidade)
