@@ -15,7 +15,7 @@
 
 ---
 
-## 🧪 Testes de Casos de Uso
+## 🧪📋 Testes de Casos de Uso
 
 - [Caso de Uso E1 ‐ Adicionar Aluno](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/06.1-Teste-Caso-de-Uso-E1-%E2%80%90-Adicionar-Aluno)
 - [Caso de Uso E2 ‐ Buscar Aluno](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/06.2-Teste-Caso-de-Uso-E2-%E2%80%90-Buscar-Aluno)
@@ -29,7 +29,7 @@
 
 ---
 
-## 🧪 Testes de Caixa-Branca
+## 🔬⚙️ Testes de Caixa-Branca
 
 - [Teste de Caixa-Branca 01](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/07.1-Teste-de-Caixa%E2%80%90Branca-01)
 - [Teste de Caixa-Branca 02](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/07.2-Teste-de-Caixa%E2%80%90Branca-02)
