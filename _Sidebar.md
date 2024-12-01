@@ -1,4 +1,4 @@
-# Custom Sidebar
+# Sidebar Sistema de Judocas
 
 ## 📘 Documentação do Projeto
 
