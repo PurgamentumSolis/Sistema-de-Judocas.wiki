@@ -36,3 +36,4 @@
 - [Teste de Caixa-Branca 03](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/07.3-Teste-de-Caixa%E2%80%90Branca-03)
 - [Teste de Caixa-Branca 04](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/07.4-Teste-de-Caixa%E2%80%90Branca-04)
 - [Teste de Caixa-Branca 05](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/07.5-Teste-de-Caixa%E2%80%90Branca-05)
+- [Métrica de Cobertura de Código](https://github.com/PurgamentumSolis/Sistema-de-Judocas/wiki/08.-M%C3%A9trica-de-Cobertura-de-C%C3%B3digo)
